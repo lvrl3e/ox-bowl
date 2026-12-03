@@ -20,7 +20,9 @@ export const FALLBACK_MENU: CategoryWithItems[] = [
       item("giant-fried-chicken", "chicken-inasal", "Chicken Inasal", 154),
       item("giant-fried-chicken", "giant-fried-chicken", "Giant Fried Chicken", 154),
       item("giant-fried-chicken", "beef-tapa", "Beef Tapa", 134),
-      item("giant-fried-chicken", "crispy-kare-kare", "Crispy Kare-Kare", 144),
+      item("giant-fried-chicken", "crispy-kare-kare", "Crispy Kare-Kare", 144, [], {
+        image: "/menu/crispy-kare-kare.png",
+      }),
     ],
   },
   {
@@ -63,9 +65,13 @@ export const FALLBACK_MENU: CategoryWithItems[] = [
       item("rice-meal", "tofu-sisig-egg", "Tofu Sisig w/ Egg", 114),
       item("rice-meal", "crispy-pork-chop", "Crispy Pork Chop", 129),
       item("rice-meal", "boneless-bangus", "Boneless Bangus", 149),
-      item("rice-meal", "lechon-kawali", "Lechon Kawali", 134),
+      item("rice-meal", "lechon-kawali", "Lechon Kawali", 134, [], {
+        image: "/menu/lechon-kawali.png",
+      }),
       item("rice-meal", "fish-fillet", "Fish Fillet", 134),
-      item("rice-meal", "chicharon-bulaklak", "Chicharon Bulaklak", 129),
+      item("rice-meal", "chicharon-bulaklak", "Chicharon Bulaklak", 129, [], {
+        image: "/menu/chicharon-bulaklak.png",
+      }),
     ],
   },
   {
@@ -94,10 +100,18 @@ export const FALLBACK_MENU: CategoryWithItems[] = [
     created_at: "",
     menu_items: [
       item("ala-carte", "sisig-with-egg", "Sisig with Egg", 149),
-      item("ala-carte", "crispy-kare-kare-ala-carte", "Crispy Kare-Kare", 149),
-      item("ala-carte", "cheesy-beef-caldereta", "Cheesy Beef Caldereta", 170),
-      item("ala-carte", "lechon-kawali-ala-carte", "Lechon Kawali", 145),
-      item("ala-carte", "chicharon-bulaklak-ala-carte", "Chicharon Bulaklak", 145),
+      item("ala-carte", "crispy-kare-kare-ala-carte", "Crispy Kare-Kare", 149, [], {
+        image: "/menu/crispy-kare-kare.png",
+      }),
+      item("ala-carte", "cheesy-beef-caldereta", "Cheesy Beef Caldereta", 170, [], {
+        image: "/menu/cheesy-beef-caldereta.png",
+      }),
+      item("ala-carte", "lechon-kawali-ala-carte", "Lechon Kawali", 145, [], {
+        image: "/menu/lechon-kawali.png",
+      }),
+      item("ala-carte", "chicharon-bulaklak-ala-carte", "Chicharon Bulaklak", 145, [], {
+        image: "/menu/chicharon-bulaklak.png",
+      }),
       item("ala-carte", "sisig-tofu", "Sisig Tofu", 119),
     ],
   },
@@ -112,8 +126,10 @@ export const FALLBACK_MENU: CategoryWithItems[] = [
         variant("Medium", 350),
         variant("Large", 390),
         variant("XL", 420),
-      ]),
-      item("pork-specialties", "pork-ribs-end-rice", "Pork Ribs End w/ Rice", 150),
+      ], { image: "/menu/crispy-pata.png" }),
+      item("pork-specialties", "pork-ribs-end-rice", "Pork Ribs End w/ Rice", 150, [], {
+        image: "/menu/pork-rib-end.png",
+      }),
     ],
   },
 ];
@@ -133,6 +149,7 @@ function item(
     advanceOrder?: boolean;
     soldOut?: boolean;
     description?: string;
+    image?: string;
   } = {}
 ) {
   return {
@@ -143,7 +160,7 @@ function item(
     description: opts.description ?? null,
     base_price: basePrice,
     has_variants: variants.length > 0,
-    image_url: null,
+    image_url: opts.image ?? null,
     is_new: opts.isNew ?? false,
     is_sold_out: opts.soldOut ?? false,
     requires_advance_order: opts.advanceOrder ?? false,
