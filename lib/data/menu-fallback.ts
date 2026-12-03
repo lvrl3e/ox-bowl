@@ -103,7 +103,9 @@ export const FALLBACK_MENU: CategoryWithItems[] = [
       item("rice-meal", "lechon-kawali", "Lechon Kawali", 134, [], {
         image: "/menu/lechon-kawali.png",
       }),
-      item("rice-meal", "fish-fillet", "Fish Fillet", 134),
+      item("rice-meal", "fish-fillet", "Fish Fillet", 134, [], {
+        image: "/menu/fish-fillet.png",
+      }),
       item("rice-meal", "chicharon-bulaklak", "Chicharon Bulaklak", 129, [], {
         image: "/menu/chicharon-bulaklak.png",
       }),
@@ -137,7 +139,9 @@ export const FALLBACK_MENU: CategoryWithItems[] = [
     sort_order: 6,
     created_at: "",
     menu_items: [
-      item("ala-carte", "sisig-with-egg", "Sisig with Egg", 149),
+      item("ala-carte", "sisig-with-egg", "Sisig with Egg", 149, [], {
+        image: "/menu/sizzling-sisig-egg.png",
+      }),
       item("ala-carte", "crispy-kare-kare-ala-carte", "Crispy Kare-Kare", 149, [], {
         image: "/menu/crispy-kare-kare.png",
       }),
