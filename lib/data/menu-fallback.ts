@@ -1,95 +1,119 @@
 import type { CategoryWithItems } from "@/lib/types/database";
 
 /**
- * Local copy of supabase/seed.sql, used only when Supabase env vars
- * aren't configured yet (first run, local dev before the project is
- * linked). Once Supabase is connected, lib/data/menu.ts fetches the
- * real thing and this file is never read. IDs here are just slugs —
- * they are never sent to a real database.
+ * Local copy of the live menu, used only when Supabase env vars aren't
+ * configured yet (first run, local dev before the project is linked).
+ * Once Supabase is connected, lib/data/menu.ts fetches the real thing
+ * and this file is never read. IDs here are just slugs — they are
+ * never sent to a real database.
  */
 export const FALLBACK_MENU: CategoryWithItems[] = [
   {
-    id: "cat-chicken",
-    slug: "chicken",
-    name: "Chicken Favorites",
+    id: "cat-giant-fried-chicken",
+    slug: "giant-fried-chicken",
+    name: "Giant Fried Chicken",
     sort_order: 1,
     created_at: "",
     menu_items: [
-      item("chicken", "giant-chicken-leg-quarter", "Giant Chicken Leg Quarter", 119),
-      item("chicken", "whole-chicken-inasal", "Whole Chicken Inasal", 369),
-      item("chicken", "chicken-wing", "Chicken Wing", null, [
-        variant("6 pcs", 399),
-        variant("12 pcs", 499),
-      ]),
-      item("chicken", "chicken-fillet", "Chicken Fillet", 189),
-      item("chicken", "chicken-ala-max-fried", "Chicken ala Max (Fried)", 329, [], { isNew: true }),
+      item("giant-fried-chicken", "sizzling-sisig-egg", "Sizzling Sisig w/ Egg", 129),
+      item("giant-fried-chicken", "fried-giant-liempo", "Fried Giant Liempo", 134),
+      item("giant-fried-chicken", "chicken-inasal", "Chicken Inasal", 154),
+      item("giant-fried-chicken", "giant-fried-chicken", "Giant Fried Chicken", 154),
+      item("giant-fried-chicken", "beef-tapa", "Beef Tapa", 134),
+      item("giant-fried-chicken", "crispy-kare-kare", "Crispy Kare-Kare", 144),
     ],
   },
   {
-    id: "cat-pork",
-    slug: "pork",
-    name: "Pork Classics",
+    id: "cat-silog-meal",
+    slug: "silog-meal",
+    name: "Silog Meal",
     sort_order: 2,
     created_at: "",
     menu_items: [
-      item("pork", "crispy-pata", "Crispy Pata", null, [
-        variant("Medium", 350),
-        variant("Large", 390),
-      ]),
-      item("pork", "lechon-kawali", "Lechon Kawali", null, [
-        variant("Small", 145),
-        variant("Large", 225),
-      ]),
-      item("pork", "chicharon-bulaklak", "Chicharon Bulaklak", null, [
-        variant("Small", 145),
-        variant("Large", 225),
-      ]),
-      item("pork", "crispy-kare-kare", "Crispy Kare-Kare", 189),
-      item("pork", "ox-tail-kare-kare", "Ox Tail Kare-Kare", 199),
-      item("pork", "lechon-belly-1kg", "Lechon Belly (1 kg)", 699, [], {
-        isNew: true,
-        advanceOrder: true,
-      }),
-      item("pork", "pork-rib-end", "Pork Rib End", 150),
-      item("pork", "pata-tim", "Pata Tim", 290),
+      item("silog-meal", "tapsilog", "Tapsilog", 144),
+      item("silog-meal", "liempo-silog", "Liempo Silog", 144),
+      item("silog-meal", "sisigsilog", "Sisigsilog", 134),
+      item("silog-meal", "bangsilog", "Bangsilog", 149),
+      item("silog-meal", "porksilog", "Porksilog", 134),
     ],
   },
   {
-    id: "cat-beef",
-    slug: "beef",
-    name: "Beef Selections",
+    id: "cat-appetizers",
+    slug: "appetizers",
+    name: "Appetizers",
     sort_order: 3,
     created_at: "",
     menu_items: [
-      item("beef", "beef-pares-bar-sebi", "Beef Pares", 150),
-      item("beef", "cheesy-beef-caldereta", "Cheesy Beef Caldereta", 190),
+      item("appetizers", "cheesy-cheese-stick", "Cheesy Cheese Stick", 75),
+      item("appetizers", "pork-bbq", "Pork BBQ", 35),
+      item("appetizers", "tokwat-baboy", "Tokwa't Baboy", 65),
+      item("appetizers", "cheesy-dynamite", "Cheesy Dynamite", 80, [], {
+        description: "3 pcs",
+      }),
     ],
   },
   {
-    id: "cat-fish",
-    slug: "fish",
-    name: "Fish Special",
+    id: "cat-rice-meal",
+    slug: "rice-meal",
+    name: "Rice Meal",
     sort_order: 4,
     created_at: "",
     menu_items: [
-      item("fish", "beer-batter-fish-fillet", "Beer Batter Fish Fillet", 180),
+      item("rice-meal", "hungarian-with-egg", "Hungarian with Egg", 114),
+      item("rice-meal", "tofu-sisig-egg", "Tofu Sisig w/ Egg", 114),
+      item("rice-meal", "crispy-pork-chop", "Crispy Pork Chop", 129),
+      item("rice-meal", "boneless-bangus", "Boneless Bangus", 149),
+      item("rice-meal", "lechon-kawali", "Lechon Kawali", 134),
+      item("rice-meal", "fish-fillet", "Fish Fillet", 134),
+      item("rice-meal", "chicharon-bulaklak", "Chicharon Bulaklak", 129),
     ],
   },
   {
-    id: "cat-specials",
-    slug: "specials",
-    name: "Specials",
+    id: "cat-student-meal",
+    slug: "student-meal",
+    name: "Student Meal — 1 Rice Only, No Unli Rice",
     sort_order: 5,
     created_at: "",
     menu_items: [
-      item("specials", "crispy-dinugaan", "Crispy Dinugaan", 150),
-      item("specials", "crispy-ulo", "Crispy Ulo", null, [
-        variant("Half", 799),
-        variant("Whole", 1650),
+      item("student-meal", "student-meal-a", "Student Meal A", 99, [], {
+        description: "2 pcs Chicken + 1 Rice",
+      }),
+      item("student-meal", "student-meal-b", "Student Meal B", 109, [], {
+        description: "1 pc Pork Chop + 1 Rice",
+      }),
+      item("student-meal", "student-meal-c", "Student Meal C", 119, [], {
+        description: "Sisig with Egg + 1 Rice",
+      }),
+    ],
+  },
+  {
+    id: "cat-ala-carte",
+    slug: "ala-carte",
+    name: "Ala Carte — For Sharing",
+    sort_order: 6,
+    created_at: "",
+    menu_items: [
+      item("ala-carte", "sisig-with-egg", "Sisig with Egg", 149),
+      item("ala-carte", "crispy-kare-kare-ala-carte", "Crispy Kare-Kare", 149),
+      item("ala-carte", "cheesy-beef-caldereta", "Cheesy Beef Caldereta", 170),
+      item("ala-carte", "lechon-kawali-ala-carte", "Lechon Kawali", 145),
+      item("ala-carte", "chicharon-bulaklak-ala-carte", "Chicharon Bulaklak", 145),
+      item("ala-carte", "sisig-tofu", "Sisig Tofu", 119),
+    ],
+  },
+  {
+    id: "cat-pork-specialties",
+    slug: "pork-specialties",
+    name: "Pork Specialties",
+    sort_order: 7,
+    created_at: "",
+    menu_items: [
+      item("pork-specialties", "crispy-pata", "Crispy Pata", null, [
+        variant("Medium", 350),
+        variant("Large", 390),
+        variant("XL", 420),
       ]),
-      item("specials", "dinakdakan", "Dinakdakan", 149),
-      item("specials", "crispy-sisig", "Crispy Sisig", 149),
-      item("specials", "smokey-sisig", "Smokey Sisig", 149),
+      item("pork-specialties", "pork-ribs-end-rice", "Pork Ribs End w/ Rice", 150),
     ],
   },
 ];
@@ -104,14 +128,19 @@ function item(
   name: string,
   basePrice: number | null,
   variants: ReturnType<typeof variant>[] = [],
-  opts: { isNew?: boolean; advanceOrder?: boolean; soldOut?: boolean } = {}
+  opts: {
+    isNew?: boolean;
+    advanceOrder?: boolean;
+    soldOut?: boolean;
+    description?: string;
+  } = {}
 ) {
   return {
     id: slug,
     category_id: `cat-${categorySlug}`,
     slug,
     name,
-    description: null,
+    description: opts.description ?? null,
     base_price: basePrice,
     has_variants: variants.length > 0,
     image_url: null,

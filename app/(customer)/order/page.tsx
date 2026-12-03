@@ -45,6 +45,9 @@ export default async function OrderPage() {
             Crispy sa unang kagat, sulit hanggang huling subo — pick a
             category below to browse.
           </p>
+          <span className="inline-block mt-4 rounded-pill bg-gold text-bg font-heading text-xs sm:text-sm font-bold uppercase tracking-wide px-4 py-1.5">
+            Unli Rice &amp; Soup
+          </span>
         </div>
       </section>
 

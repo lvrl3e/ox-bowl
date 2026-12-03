@@ -16,12 +16,12 @@ import { formatTime12h } from "@/lib/format";
 export const dynamic = "force-dynamic";
 
 const FAVORITE_SLUGS = [
-  "giant-chicken-leg-quarter",
+  "giant-fried-chicken",
   "crispy-pata",
-  "lechon-belly-1kg",
-  "whole-chicken-inasal",
-  "beef-pares-bar-sebi",
-  "beer-batter-fish-fillet",
+  "chicken-inasal",
+  "tapsilog",
+  "crispy-kare-kare",
+  "pork-ribs-end-rice",
 ];
 
 export default async function HomePage() {
