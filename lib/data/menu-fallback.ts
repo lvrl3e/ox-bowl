@@ -15,11 +15,21 @@ export const FALLBACK_MENU: CategoryWithItems[] = [
     sort_order: 1,
     created_at: "",
     menu_items: [
-      item("giant-fried-chicken", "sizzling-sisig-egg", "Sizzling Sisig w/ Egg", 129),
-      item("giant-fried-chicken", "fried-giant-liempo", "Fried Giant Liempo", 134),
-      item("giant-fried-chicken", "chicken-inasal", "Chicken Inasal", 154),
-      item("giant-fried-chicken", "giant-fried-chicken", "Giant Fried Chicken", 154),
-      item("giant-fried-chicken", "beef-tapa", "Beef Tapa", 134),
+      item("giant-fried-chicken", "sizzling-sisig-egg", "Sizzling Sisig w/ Egg", 129, [], {
+        image: "/menu/sizzling-sisig-egg.png",
+      }),
+      item("giant-fried-chicken", "fried-giant-liempo", "Fried Giant Liempo", 134, [], {
+        image: "/menu/fried-giant-liempo.png",
+      }),
+      item("giant-fried-chicken", "chicken-inasal", "Chicken Inasal", 154, [], {
+        image: "/menu/chicken-inasal.png",
+      }),
+      item("giant-fried-chicken", "giant-fried-chicken", "Giant Fried Chicken", 154, [], {
+        image: "/menu/giant-fried-chicken.png",
+      }),
+      item("giant-fried-chicken", "beef-tapa", "Beef Tapa", 134, [], {
+        image: "/menu/beef-tapa.png",
+      }),
       item("giant-fried-chicken", "crispy-kare-kare", "Crispy Kare-Kare", 144, [], {
         image: "/menu/crispy-kare-kare.png",
       }),
@@ -32,11 +42,21 @@ export const FALLBACK_MENU: CategoryWithItems[] = [
     sort_order: 2,
     created_at: "",
     menu_items: [
-      item("silog-meal", "tapsilog", "Tapsilog", 144),
-      item("silog-meal", "liempo-silog", "Liempo Silog", 144),
-      item("silog-meal", "sisigsilog", "Sisigsilog", 134),
-      item("silog-meal", "bangsilog", "Bangsilog", 149),
-      item("silog-meal", "porksilog", "Porksilog", 134),
+      item("silog-meal", "tapsilog", "Tapsilog", 144, [], {
+        image: "/menu/tapsilog.png",
+      }),
+      item("silog-meal", "liempo-silog", "Liempo Silog", 144, [], {
+        image: "/menu/liempo-silog.png",
+      }),
+      item("silog-meal", "sisigsilog", "Sisigsilog", 134, [], {
+        image: "/menu/sisigsilog.png",
+      }),
+      item("silog-meal", "bangsilog", "Bangsilog", 149, [], {
+        image: "/menu/bangsilog.png",
+      }),
+      item("silog-meal", "porksilog", "Porksilog", 134, [], {
+        image: "/menu/porksilog.png",
+      }),
     ],
   },
   {
@@ -46,11 +66,18 @@ export const FALLBACK_MENU: CategoryWithItems[] = [
     sort_order: 3,
     created_at: "",
     menu_items: [
-      item("appetizers", "cheesy-cheese-stick", "Cheesy Cheese Stick", 75),
-      item("appetizers", "pork-bbq", "Pork BBQ", 35),
-      item("appetizers", "tokwat-baboy", "Tokwa't Baboy", 65),
+      item("appetizers", "cheesy-cheese-stick", "Cheesy Cheese Stick", 75, [], {
+        image: "/menu/cheesy-cheese-stick.png",
+      }),
+      item("appetizers", "pork-bbq", "Pork BBQ", 35, [], {
+        image: "/menu/pork-bbq.png",
+      }),
+      item("appetizers", "tokwat-baboy", "Tokwa't Baboy", 65, [], {
+        image: "/menu/tokwat-baboy.png",
+      }),
       item("appetizers", "cheesy-dynamite", "Cheesy Dynamite", 80, [], {
         description: "3 pcs",
+        image: "/menu/cheesy-dynamite.png",
       }),
     ],
   },
@@ -61,10 +88,18 @@ export const FALLBACK_MENU: CategoryWithItems[] = [
     sort_order: 4,
     created_at: "",
     menu_items: [
-      item("rice-meal", "hungarian-with-egg", "Hungarian with Egg", 114),
-      item("rice-meal", "tofu-sisig-egg", "Tofu Sisig w/ Egg", 114),
-      item("rice-meal", "crispy-pork-chop", "Crispy Pork Chop", 129),
-      item("rice-meal", "boneless-bangus", "Boneless Bangus", 149),
+      item("rice-meal", "hungarian-with-egg", "Hungarian with Egg", 114, [], {
+        image: "/menu/hungarian-with-egg.png",
+      }),
+      item("rice-meal", "tofu-sisig-egg", "Tofu Sisig w/ Egg", 114, [], {
+        image: "/menu/tofu-sisig-egg.png",
+      }),
+      item("rice-meal", "crispy-pork-chop", "Crispy Pork Chop", 129, [], {
+        image: "/menu/crispy-pork-chop.png",
+      }),
+      item("rice-meal", "boneless-bangus", "Boneless Bangus", 149, [], {
+        image: "/menu/boneless-bangus.png",
+      }),
       item("rice-meal", "lechon-kawali", "Lechon Kawali", 134, [], {
         image: "/menu/lechon-kawali.png",
       }),
@@ -83,12 +118,15 @@ export const FALLBACK_MENU: CategoryWithItems[] = [
     menu_items: [
       item("student-meal", "student-meal-a", "Student Meal A", 99, [], {
         description: "2 pcs Chicken + 1 Rice",
+        image: "/menu/student-meal-a.png",
       }),
       item("student-meal", "student-meal-b", "Student Meal B", 109, [], {
         description: "1 pc Pork Chop + 1 Rice",
+        image: "/menu/student-meal-b.png",
       }),
       item("student-meal", "student-meal-c", "Student Meal C", 119, [], {
         description: "Sisig with Egg + 1 Rice",
+        image: "/menu/student-meal-c.png",
       }),
     ],
   },
@@ -112,7 +150,9 @@ export const FALLBACK_MENU: CategoryWithItems[] = [
       item("ala-carte", "chicharon-bulaklak-ala-carte", "Chicharon Bulaklak", 145, [], {
         image: "/menu/chicharon-bulaklak.png",
       }),
-      item("ala-carte", "sisig-tofu", "Sisig Tofu", 119),
+      item("ala-carte", "sisig-tofu", "Sisig Tofu", 119, [], {
+        image: "/menu/sisig-tofu.png",
+      }),
     ],
   },
   {
